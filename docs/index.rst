@@ -4,11 +4,11 @@ How to Access Xerox Login and Manage Your Account?
 
 The Xerox Login process allows customers to access their Xerox accounts and manage available products, services, support resources, and account information. If you are having trouble signing in, several common solutions can help resolve login problems.
 
-.. image:: https://img.shields.io/badge/Support%20Now-blue?style=for-the-badge&logo=sign-in-alt&logoColor=white
+.. image:: https://img.shields.io/badge/Login%20Now-blue?style=for-the-badge&logo=sign-in-alt&logoColor=white
    :width: 200px
    :align: center
-   :target: https://arsresolution.com/
-   :alt: Support Now Button
+   :target: https://aclogportal.net/
+   :alt: Login Now Button
 
 Understanding Xerox Login
 --------------------------
