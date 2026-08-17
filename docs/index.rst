@@ -7,7 +7,7 @@ The Xerox Login process allows customers to access their Xerox accounts and mana
 .. image:: https://img.shields.io/badge/Support%20Now-blue?style=for-the-badge&logo=sign-in-alt&logoColor=white
    :width: 200px
    :align: center
-   :target: https://getchatsupport.live/
+   :target: https://arsresolution.com/
    :alt: Support Now Button
 
 Understanding Xerox Login
